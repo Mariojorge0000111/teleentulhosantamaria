@@ -37,6 +37,7 @@ const schema = {
       <div class="botoes">
         <a class="btn btn-whats" href={linkWhatsapp()} target="_blank" rel="noopener" data-evento="whatsapp"><IconeWhats />Chamar no WhatsApp</a>
       </div>
+      {SITE.telefone && <p style="margin-top:1.5rem"><a href={SITE.telefoneLink}>{SITE.telefone}</a></p>}
       {SITE.horario && <p style="margin-top:1.5rem">Horário de atendimento: {SITE.horario}.</p>}
       <p style="margin-top:1.5rem">O {SITE.nome} é um canal de orçamento de caçambas em Santa Maria e região. O serviço é executado por empresa parceira do ramo, responsável pela entrega, pela retirada e pela destinação do entulho.</p>
     </div>

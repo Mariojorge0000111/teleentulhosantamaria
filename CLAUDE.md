@@ -1,6 +1,6 @@
 # teleentulhosantamaria · Tele Entulho Santa Maria (teleentulhosantamaria.com.br)
 
-Site de aluguel (rank and rent) do Mário Jorge. Ranqueia no Google para tele entulho / caçamba de entulho em Santa Maria (RS). Os leads vão para o WhatsApp dele (5555991438702) e ele mesmo os repassa. Quando o site for alugado, troca-se só o `src/config.ts` (nome, WhatsApp, horário, empresa).
+Site de aluguel (rank and rent) do Mário Jorge. Ranqueia no Google para tele entulho / caçamba de entulho em Santa Maria (RS). Os leads vão para o WhatsApp dele (553491003077) e ele mesmo os repassa. Quando o site for alugado, troca-se só o `src/config.ts` (nome, WhatsApp, horário, empresa).
 
 ## Stack e publicação
 - Astro 7 + @astrojs/sitemap (com `lastmod`), Node 22 (`.node-version`). `trailingSlash: 'always'`, CSS inline.
