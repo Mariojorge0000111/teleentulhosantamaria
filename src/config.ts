@@ -9,9 +9,12 @@ export const SITE = {
   estado: 'RS',
 
   // WhatsApp com DDI + DDD + número, só números
-  whatsapp: '5555991438702',
+  whatsapp: '553491003077',
   // Telefone exibido no site (deixe vazio para não exibir)
-  telefone: '',
+  telefone: '(34) 9100-3077',
+  // Mesmo número no schema JSON-LD e no link tel:
+  telefoneSchema: '+55-34-9100-3077',
+  telefoneLink: 'tel:+553491003077',
   mensagemWhatsapp: 'Olá! Vim pelo site Tele Entulho Santa Maria e quero um orçamento de caçamba.',
 
   // Horário de atendimento (deixe vazio até combinar com a empresa parceira)
